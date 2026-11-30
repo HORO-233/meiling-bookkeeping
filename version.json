@@ -1,9 +1,9 @@
 {
-  "versionCode": 39,
-  "versionName": "2.97",
-  "url": "https://github.com/HORO-233/meiling-bookkeeping/releases/download/v2.97/meiling-bookkeeping-2.97.apk",
+  "versionCode": 40,
+  "versionName": "2.98",
+  "url": "https://github.com/HORO-233/meiling-bookkeeping/releases/download/v2.98/meiling-bookkeeping-2.98.apk",
   "size": 803055,
-  "sha256": "5d2c7edce0c0f2cd38beecedb40462d8080f3efda7f69490eacb146671d83864",
-  "notes": "修复：应用名称与组件标签乱码\n新增：应用内检查更新、意见反馈",
+  "sha256": "3707ecb5a16a4128844c4b375a40ce3d9001523089f2f01d76f653387f985d77",
+  "notes": "修复：下载加速线路失效导致应用内更新失败\n优化：镜像返回内容不符时自动切换下一条线路",
   "force": false
 }
